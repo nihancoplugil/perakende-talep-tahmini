@@ -1,0 +1,37 @@
+# Veri dosyaları (README'deki bağlantıdan indirilir)
+data/*.csv
+data/*.zip
+data/*.parquet
+data/*.xlsx
+!data/README.md
+
+# Kimlik bilgileri ve gizli dosyalar
+.env
+*.env
+credentials*.json
+client_secret*.json
+service_account*.json
+token*.json
+*.pem
+*.key
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+.config/
+sample_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office geçici dosyaları
+~$*
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
